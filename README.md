@@ -46,7 +46,7 @@ My goal is to transform raw data into meaningful insights that support better bu
 
 ## 📬 Connect With Me
 
-- **GitHub:** [@vamshikrishnas-datascienecerepo](https://github.com/vamshikrishnas-datascienecerepo)
+- **GitHub:** [@vamshikrishnas-datascienecerepo](https://github.com/vamshis-data-science-work/Data-Science-Portfolio)
 
 ---
 
